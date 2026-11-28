@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Periódico Digital</title>
+    <link rel="stylesheet" href="./trabajofinal.css">
+  </head>
+
+  <body>
+    <!-- Encabezado del periódico -->
+    <header>
+      <h1>El IMFORMADOR</h1>
+      <p>La actualidad en tus manos</p>
+    </header>
+
+    <!-- Menú de navegación -->
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#nacionales">Nacionales</a>
+      <a href="#internacionales">Internacionales</a>
+      <a href="#deportes">Deportes</a>
+       <a href="#suscripcion">suscripcion</a>
+    </nav>
+
+    <main class="contenedor" id="inicio">
+      <!-- Noticia principal -->
+      <section class="principal">
+        <p class="categoria">NOTICIA PRINCIPAL</p>
+
+        <img src="./dgi.jpg" alt="Periódicos y noticias" />
+
+        <h2>Bienvenidos a nuestro periódico digital</h2>
+
+        <p>
+          Impuestos Internos exhorta aprovechar amnistía fiscal vigentes hasta el 31 de diciembre 2026
+        </p>
+      </section>
+
+      <!-- Sección de noticias -->
+      <section id="nacionales">
+        <h2>Últimas noticias</h2>
+
+        <div class="noticias">
+          <article class="noticia">
+            <p class="categoria">NACIONALES</p>
+
+            <img src="./Abinader.jpeg" alt="Ciudad" />
+
+            <h3>Noticias de nuestro país</h3>
+
+            <p>
+             Presidente Abinader dará este lunes primer palazo para la construcción de la Autopista del Ámbar </p>
+          </article>
+
+          <article class="noticia" id="internacionales">
+            <p class="categoria">INTERNACIONALES</p>
+
+            <img src="./españa.jpeg" alt="Edificios de una ciudad" />
+
+            <h3>Información internacional</h3>
+
+            <p>
+              A tres días de las elecciones en España: los principales líderes se miden en último debate
+            </p>
+          </article>
+
+          <article class="noticia" id="deportes">
+            <p class="categoria">DEPORTES</p>
+
+            <img src="./deporte.jpg" alt="Competencia deportiva" />
+
+            <h3>Lo mejor del deporte</h3>
+
+            <p>
+             Estrellas dan triple golpe: vencen al Licey 14-3, ganan su décimo corrido y toman la cima
+            </p>
+          </article>
+
+          <article class="noticia">
+            <p class="categoria">TECNOLOGÍA</p>
+
+            <img src="./japon.jpeg" alt="Personas trabajando con tecnología" />
+
+            <h3>Avances tecnológicos</h3>
+
+            <p>
+              pón reclutará astronautas por primera vez en seis años de cara a misiones lunares
+
+            </p>
+          </article>
+          <section class="suscripcion" id="suscripcion">
+    <h2>¡Suscríbete a EL INFORMADOR!</h2>
+
+    <p>Recibe las noticias  directamente en tu correo electrónico.</p>
+
+    <form id="formularioSuscripcion">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" placeholder="ejemplo@gmail.com" required>
+
+        <label for="tipo">Tipo de suscripción:</label>
+        <select id="tipo" required>
+            <option value="">Selecciona una opción</option>
+            <option value="Gratis">Suscripción gratuita</option>
+            <option value="Premium">Suscripción premium</option>
+        </select>
+
+        <button type="submit">Suscribirse</button>
+    </form>
+
+    <p id="mensaje"></p>
+</section>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 - Periódico Digital</p>
+    </footer>
+  </body>
+</html>
